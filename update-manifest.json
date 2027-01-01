@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.1.8 - soldier selection and MOVE/ATTACK/DEFEND/STOP commands, realistic 0 A.D. units, King Mahmoud on throne in big walled castle with streets, farms and livestock outside, farmers harvest to granary, visible night with moonlight and torches. Same save continues.",
-  "sha256": "714be997c5584b0369a0e45cb97d9ba709da97742685bfc52d1ce84b6e6bcc3d",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.1.8/EgyptianHillDefense-v0.1.8-win.zip",
-  "version": "0.1.8",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.1.8/EgyptianHillDefense-v0.1.8-win.zip"
+  "notes": "Egyptian Hill Defense v0.1.9 - the game never ends: no victory/defeat/restart, raids are endless events, temple repaired by builders, same save forever. Includes v0.1.8 selection/commands, castle, farms, livestock, night torches.",
+  "sha256": "41c96ef84d7ca0edbdcf757ad159148e75329dafd50be730a5bb4d4af66e0a49",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.1.9/EgyptianHillDefense-v0.1.9-win.zip",
+  "version": "0.1.9",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.1.9/EgyptianHillDefense-v0.1.9-win.zip"
 }
