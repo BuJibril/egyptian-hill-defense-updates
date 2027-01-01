@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.2.2 - spacious city on wide streets, doors/windows open and close, people talk and shop at the market, banners, lanterns and torches between houses, no overlapping soldiers or buildings. Same save continues.",
-  "sha256": "68c877e739188618ca0f2c4f12d8ab2bc11710ede37d07f562e8480dae8995f2",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.2/EgyptianHillDefense-v0.2.2-win.zip",
-  "version": "0.2.2",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.2/EgyptianHillDefense-v0.2.2-win.zip"
+  "notes": "Egyptian Hill Defense v0.2.3 - giant models fixed, Esc menu buttons work, Arabic shaped correctly. Includes spacious city, doors, market, decorations. Same save continues.",
+  "sha256": "51f9319670194b415f7b2284c6682e0145f53ff4ad95d0a81e00cf9345815dea",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.3/EgyptianHillDefense-v0.2.3-win.zip",
+  "version": "0.2.3",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.3/EgyptianHillDefense-v0.2.3-win.zip"
 }
