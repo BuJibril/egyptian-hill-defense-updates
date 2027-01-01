@@ -1,1 +1,8 @@
-{"version":"0.1.1","zipUrl":"https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.1.1/unity-hill-defense-v0.1.1.zip","sha256":"38ca64f8ad334358fcf6e0f6d84dcbe52973a01251ee4645edcdc7b5280bd71d","exeName":"","mandatory":false,"notes":"Egyptian Hill Defense v0.1.1 - auto-updater enabled, same save continues."}
+{
+  "version": "0.1.2",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.1.2/unity-hill-defense-v0.1.2.zip",
+  "sha256": "7f22cbefd548ef01e17d1b188e93001c3f1894bc5a7cc97f3f8a9c889ededb3e",
+  "exeName": "EgyptianHillDefense.exe",
+  "mandatory": false,
+  "notes": "Egyptian Hill Defense v0.1.2 - camera controls fix, fixed packages, one-click Windows build. Same save continues."
+}
