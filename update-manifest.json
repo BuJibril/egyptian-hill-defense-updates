@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.1.4 - real animated models, very large map with all kingdoms (Egypt/King Mahmoud, Indonesia/Queen Lilik, Rome/Augustus, Persia/Cyrus, Vikings/Ragnar, China/Wu), city-building and life simulation, sea, boats and fishermen. Same save continues.",
-  "sha256": "20a427ed71194ce43302f5429ec9bdaaab6fee60bcf4e9e162222041580b4515",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.1.4/EgyptianHillDefense-v0.1.4-win.zip",
-  "version": "0.1.4",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.1.4/EgyptianHillDefense-v0.1.4-win.zip"
+  "notes": "Egyptian Hill Defense v0.1.5 - auto-updater fixed; real animated models, very large map with all kingdoms, city-building and life simulation, sea, boats and fishermen. Same save continues.",
+  "sha256": "c77b2b46a06ccc91313900dd4cff35f9278500be9b53472eca08b9c6216e8ed3",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.1.5/EgyptianHillDefense-v0.1.5-win.zip",
+  "version": "0.1.5",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.1.5/EgyptianHillDefense-v0.1.5-win.zip"
 }
