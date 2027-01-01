@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.3.0 - restart now continues the same world for real: your actual army with its wounds and defend posts, wall/tower/gate damage and destroyed segments (builders rebuild the rubble), and any raid in progress are saved and restored. Same save continues.",
-  "sha256": "92acfec4ed58a6668d2d58df78d08dea4deedaee516ee287177a9510a988fe41",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.3.0/EgyptianHillDefense-v0.3.0-win.zip",
-  "version": "0.3.0",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.3.0/EgyptianHillDefense-v0.3.0-win.zip"
+  "notes": "Egyptian Hill Defense v0.3.1 - Imhotep builds for real: construction now costs gold and wood from your treasury (with a reserve so the kingdom is never bankrupted), pauses honestly when resources are low, his crew walks to each new site instead of teleporting, and every completed district building is restored on load. Same save continues.",
+  "sha256": "1cd35cf283b9c1c8264dec85b6a50d5bb6ccea523d10635707e506a98298572e",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.3.1/EgyptianHillDefense-v0.3.1-win.zip",
+  "version": "0.3.1",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.3.1/EgyptianHillDefense-v0.3.1-win.zip"
 }
