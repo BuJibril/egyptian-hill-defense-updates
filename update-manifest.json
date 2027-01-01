@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.2.0 - Esc pause menu: Resume, Save now, Save & Exit, Exit (English/Arabic). Endless world, raids as events, selection/commands, castle, farms, livestock, night torches. Same save continues.",
-  "sha256": "5b60f0b00efc1a2e71015b59bfa5a4824ddd4d0a2979389a6a6104ce1b92e118",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.0/EgyptianHillDefense-v0.2.0-win.zip",
-  "version": "0.2.0",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.0/EgyptianHillDefense-v0.2.0-win.zip"
+  "notes": "Egyptian Hill Defense v0.2.1 - natural movement: swinging arms and legs, weapon swings, farmers harvest, animals gait/graze/peck. Includes Esc menu, endless world, castle, farms. Same save continues.",
+  "sha256": "93cae1f1b0dfd4084726695e6ab0ca1f3690be662a761b368729ea39fc492703",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.1/EgyptianHillDefense-v0.2.1-win.zip",
+  "version": "0.2.1",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.1/EgyptianHillDefense-v0.2.1-win.zip"
 }
