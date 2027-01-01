@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.2.5 - Army Commander Hor-emheb defends the kingdom, houses fully static, graphics audit upgrade. Same save continues.",
-  "sha256": "545e5150d8254f5b49a015062b16281ae942e792b59eb61396ae8042fe8a4d53",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.5/EgyptianHillDefense-v0.2.5-win.zip",
-  "version": "0.2.5",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.5/EgyptianHillDefense-v0.2.5-win.zip"
+  "notes": "Egyptian Hill Defense v0.2.6 - all corpses remain and decompose over 3 days, Commander Hor-emheb recruits and trains soldiers. Same save continues.",
+  "sha256": "f579f9815d8dcce0fea8b5d161023ee502d05daeb1a4098bb9a7c203d6a3a8b6",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.6/EgyptianHillDefense-v0.2.6-win.zip",
+  "version": "0.2.6",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.6/EgyptianHillDefense-v0.2.6-win.zip"
 }
