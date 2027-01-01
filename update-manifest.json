@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.2.8 - updater checks every 60 seconds, Esc menu update button. Includes living world and realistic combat. Same save continues.",
-  "sha256": "e3645700104348cf194481a55bf145f1099bd219482edd64a0129d721b060e27",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.8/EgyptianHillDefense-v0.2.8-win.zip",
-  "version": "0.2.8",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.8/EgyptianHillDefense-v0.2.8-win.zip"
+  "notes": "Egyptian Hill Defense v0.2.9 - castle wall and gate now physically block movement: enemies attack the wall/gate, troops and civilians route through the gate and wait while closed, breaches are real, arrows arc over the wall. Same save continues.",
+  "sha256": "79f1dac9cd9ac0e4f9070b5785b2f59baf0120b9da6b3b4ecd43e6a652b4258b",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.9/EgyptianHillDefense-v0.2.9-win.zip",
+  "version": "0.2.9",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.9/EgyptianHillDefense-v0.2.9-win.zip"
 }
