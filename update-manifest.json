@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.1.6 - much bigger map 1400x1400, minimap and F1-F6 kingdom jumps, realistic PBR textures, clay roofs, dunes, Nile palms, fog, sky, shadows, animated water, 0 A.D. Egyptian houses and temple. Same save continues.",
-  "sha256": "d72c03b59a20d95a5f5ab677c2ac0fa5aea57bc4fd9b523abd276d367fce213e",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.1.6/EgyptianHillDefense-v0.1.6-win.zip",
-  "version": "0.1.6",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.1.6/EgyptianHillDefense-v0.1.6-win.zip"
+  "notes": "Egyptian Hill Defense v0.1.7 - everything in v0.1.6 (1400x1400 map, minimap, F1-F6, realistic textures, 0 A.D. Egyptian buildings) plus updater fix for duplicate game instances. Close all game windows before updating this once. Same save continues.",
+  "sha256": "07da5d1f1462100183c943560cc535b33ce7ce288a87754fb23132219f2ba1d8",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.1.7/EgyptianHillDefense-v0.1.7-win.zip",
+  "version": "0.1.7",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.1.7/EgyptianHillDefense-v0.1.7-win.zip"
 }
