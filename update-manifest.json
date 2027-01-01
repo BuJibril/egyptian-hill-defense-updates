@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.2.4 - shadows fixed, consistent human scale, natural speeds, slower combat with blood and corpses decomposing over 3 days, opening castle gate, wall archers, Chief Engineers growing every city, economies/trade/wealth ranking. Same save continues.",
-  "sha256": "abd4187b79a9df60fc6c3ab14127bae84498d75a071b8f7c462172858fc99439",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.4/EgyptianHillDefense-v0.2.4-win.zip",
-  "version": "0.2.4",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.4/EgyptianHillDefense-v0.2.4-win.zip"
+  "notes": "Egyptian Hill Defense v0.2.5 - Army Commander Hor-emheb defends the kingdom, houses fully static, graphics audit upgrade. Same save continues.",
+  "sha256": "545e5150d8254f5b49a015062b16281ae942e792b59eb61396ae8042fe8a4d53",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.5/EgyptianHillDefense-v0.2.5-win.zip",
+  "version": "0.2.5",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.5/EgyptianHillDefense-v0.2.5-win.zip"
 }
