@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.3.1 - Imhotep builds for real: construction now costs gold and wood from your treasury (with a reserve so the kingdom is never bankrupted), pauses honestly when resources are low, his crew walks to each new site instead of teleporting, and every completed district building is restored on load. Same save continues.",
-  "sha256": "1cd35cf283b9c1c8264dec85b6a50d5bb6ccea523d10635707e506a98298572e",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.3.1/EgyptianHillDefense-v0.3.1-win.zip",
-  "version": "0.3.1",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.3.1/EgyptianHillDefense-v0.3.1-win.zip"
+  "notes": "Egyptian Hill Defense v0.3.2 - F5 now only jumps to the Vikings kingdom (quick save is F9 / Ctrl+S), Commander Hor-emheb's Arabic status line renders correctly, and fallen bodies are never cleared early: every body stays its full 3 days. Same save continues.",
+  "sha256": "463d727afc595b62e11da03852c17a13048a60c96caf9a0915f4a7c8aa50a2b3",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.3.2/EgyptianHillDefense-v0.3.2-win.zip",
+  "version": "0.3.2",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.3.2/EgyptianHillDefense-v0.3.2-win.zip"
 }
