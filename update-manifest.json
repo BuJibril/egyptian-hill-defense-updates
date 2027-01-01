@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.1.9 - the game never ends: no victory/defeat/restart, raids are endless events, temple repaired by builders, same save forever. Includes v0.1.8 selection/commands, castle, farms, livestock, night torches.",
-  "sha256": "41c96ef84d7ca0edbdcf757ad159148e75329dafd50be730a5bb4d4af66e0a49",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.1.9/EgyptianHillDefense-v0.1.9-win.zip",
-  "version": "0.1.9",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.1.9/EgyptianHillDefense-v0.1.9-win.zip"
+  "notes": "Egyptian Hill Defense v0.2.0 - Esc pause menu: Resume, Save now, Save & Exit, Exit (English/Arabic). Endless world, raids as events, selection/commands, castle, farms, livestock, night torches. Same save continues.",
+  "sha256": "5b60f0b00efc1a2e71015b59bfa5a4824ddd4d0a2979389a6a6104ce1b92e118",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.0/EgyptianHillDefense-v0.2.0-win.zip",
+  "version": "0.2.0",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.0/EgyptianHillDefense-v0.2.0-win.zip"
 }
