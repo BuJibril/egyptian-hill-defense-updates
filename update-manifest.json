@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.2.6 - all corpses remain and decompose over 3 days, Commander Hor-emheb recruits and trains soldiers. Same save continues.",
-  "sha256": "f579f9815d8dcce0fea8b5d161023ee502d05daeb1a4098bb9a7c203d6a3a8b6",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.6/EgyptianHillDefense-v0.2.6-win.zip",
-  "version": "0.2.6",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.6/EgyptianHillDefense-v0.2.6-win.zip"
+  "notes": "Egyptian Hill Defense v0.2.7 - living foreign cities, physical trade caravans and ship, realistic blood and corpses, readable sword/shield combat, commander defend/sortie/return orders. Same save continues.",
+  "sha256": "9334963bed2442903dbdc0576eacd5513292f44f8c90ed59c6e8c6eb1cfbb2aa",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.7/EgyptianHillDefense-v0.2.7-win.zip",
+  "version": "0.2.7",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.2.7/EgyptianHillDefense-v0.2.7-win.zip"
 }
