@@ -1,1 +1,9 @@
-{"exeName":"EgyptianHillDefense.exe","mandatory":false,"notes":"Egyptian Hill Defense v0.4.14 - Real duels, bandit camps, diplomacy, foreign cities develop. Same save continues.","sha256":"01431e63baf35b648025da8dabdbf30752a08b4039271b6ba9fd342b537c0062","url":"https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.14/EgyptianHillDefense-v0.4.14-win.zip","version":"0.4.14","zipUrl":"https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.14/EgyptianHillDefense-v0.4.14-win.zip"}
+{
+  "exeName": "EgyptianHillDefense.exe",
+  "mandatory": false,
+  "notes": "Egyptian Hill Defense v0.4.15 - Selection rings, move marker and blood hug the terrain slope; temple ring sized and visible. Same save continues.",
+  "sha256": "65a12a668e79cd55a3bc0413b233600ea40122997aad4520b044d8eb259bca74",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.15/EgyptianHillDefense-v0.4.15-win.zip",
+  "version": "0.4.15",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.15/EgyptianHillDefense-v0.4.15-win.zip"
+}
