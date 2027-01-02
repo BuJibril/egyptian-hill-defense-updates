@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.4.24 - Real civilization buildings. Same save continues.",
-  "sha256": "091cad02cb34f755088e4ed3a036dc60e69b7bfd63b2eee046983db6a390cd15",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.24/EgyptianHillDefense-v0.4.24-win.zip",
-  "version": "0.4.24",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.24/EgyptianHillDefense-v0.4.24-win.zip"
+  "notes": "Egyptian Hill Defense v0.4.26 - Formations and elite units. Same save continues.",
+  "sha256": "3485c4df0a77107d70e36bee6663b609d1521c33cc19d0baaf088d37d485c42f",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.26/EgyptianHillDefense-v0.4.26-win.zip",
+  "version": "0.4.26",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.26/EgyptianHillDefense-v0.4.26-win.zip"
 }
