@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.3.4 - Real night: moon arc and stars, sky follows the day, torch light in every capital, and markets close at night as traders and shoppers go home. Same save continues.",
-  "sha256": "33be03fa362763cada514f9d4383e5ec75efeddd66b67c104c646176f15d17fb",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.3.4/EgyptianHillDefense-v0.3.4-win.zip",
-  "version": "0.3.4",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.3.4/EgyptianHillDefense-v0.3.4-win.zip"
+  "notes": "Egyptian Hill Defense v0.3.5 - Living foreign capitals: children play by day and go home at night, farmers harvest real crop fields and carry grain to market, fenced livestock pens with cows, sheep, goats and chickens in every kingdom. Same save continues.",
+  "sha256": "91c2e8b699b17bee9133e13a3629e0a944e6cfabbc949227c7019c9e9c957ee4",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.3.5/EgyptianHillDefense-v0.3.5-win.zip",
+  "version": "0.3.5",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.3.5/EgyptianHillDefense-v0.3.5-win.zip"
 }
