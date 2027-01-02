@@ -1,7 +1,7 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.4.22 - Living foreign cities, open gates, free camera, new UI. Same save continues.",
+  "notes": "Egyptian Hill Defense v0.4.22 - Foreign cities visibly develop (canals, walls, suburbs, landmarks, festivals), free Total War camera, gates open by default, solid walls pathing, new HUD/minimap/portraits. Same save continues.",
   "sha256": "7a61aa560cebcf21dd8f41678a23dac9b8c54e6f4ad9c91d82cc1fe9bf0a0417",
   "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.22/EgyptianHillDefense-v0.4.22-win.zip",
   "version": "0.4.22",
