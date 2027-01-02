@@ -1,9 +1,1 @@
-{
-  "exeName": "EgyptianHillDefense.exe",
-  "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.4.13 - No sky animals, one natural human scale, upright farmers, seated riders, thrones sized to rulers, real selection portraits, realistic Arabic minimap, detailed fish/market stalls. Same save continues.",
-  "sha256": "5c78add526cfc6b9fccf97ddf93974c2bd95d61da8a74dd0f88a3a59486513ae",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.13/EgyptianHillDefense-v0.4.13-win.zip",
-  "version": "0.4.13",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.13/EgyptianHillDefense-v0.4.13-win.zip"
-}
+{"exeName":"EgyptianHillDefense.exe","mandatory":false,"notes":"Egyptian Hill Defense v0.4.14 - Real duels, bandit camps, diplomacy, foreign cities develop. Same save continues.","sha256":"01431e63baf35b648025da8dabdbf30752a08b4039271b6ba9fd342b537c0062","url":"https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.14/EgyptianHillDefense-v0.4.14-win.zip","version":"0.4.14","zipUrl":"https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.14/EgyptianHillDefense-v0.4.14-win.zip"}
