@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.4.21 - Sky animal fixed at source, performance auto quality, realistic gait. Same save continues.",
-  "sha256": "3726eeae6f44e51c8fe4ca4ca333fd938e0f17218f7550d55a5feee360f2c0e1",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.21/EgyptianHillDefense-v0.4.21-win.zip",
-  "version": "0.4.21",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.21/EgyptianHillDefense-v0.4.21-win.zip"
+  "notes": "Egyptian Hill Defense v0.4.22 - Living foreign cities, open gates, free camera, new UI. Same save continues.",
+  "sha256": "7a61aa560cebcf21dd8f41678a23dac9b8c54e6f4ad9c91d82cc1fe9bf0a0417",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.22/EgyptianHillDefense-v0.4.22-win.zip",
+  "version": "0.4.22",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.22/EgyptianHillDefense-v0.4.22-win.zip"
 }
