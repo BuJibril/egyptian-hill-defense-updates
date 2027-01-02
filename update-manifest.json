@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.4.20 - River valley walls: dune cliffs beside the inland rivers are now smooth valley slopes. Ports and fields unchanged. Same save continues.",
-  "sha256": "65a9b6a253a521fb2c3de8880e4d5db0b31816fa62b5f7fedc95f51334d071e0",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.20/EgyptianHillDefense-v0.4.20-win.zip",
-  "version": "0.4.20",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.20/EgyptianHillDefense-v0.4.20-win.zip"
+  "notes": "Egyptian Hill Defense v0.4.21 - Sky animal fixed at source, performance auto quality, realistic gait. Same save continues.",
+  "sha256": "3726eeae6f44e51c8fe4ca4ca333fd938e0f17218f7550d55a5feee360f2c0e1",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.21/EgyptianHillDefense-v0.4.21-win.zip",
+  "version": "0.4.21",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.21/EgyptianHillDefense-v0.4.21-win.zip"
 }
