@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.4.36 - Sacred relics. Same save continues.",
-  "sha256": "4a89e7d5305fc71b153f44e8483312ace3003ab4b1798e1c29cabb08ef63df2a",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.36/EgyptianHillDefense-v0.4.36-win.zip",
-  "version": "0.4.36",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.36/EgyptianHillDefense-v0.4.36-win.zip"
+  "notes": "Egyptian Hill Defense v0.4.37 - Royal games. Same save continues.",
+  "sha256": "75abf40d1536a0305903b8f19043b151f5bbcb5d85b0f6af012f7c9b26b817b2",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.37/EgyptianHillDefense-v0.4.37-win.zip",
+  "version": "0.4.37",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.37/EgyptianHillDefense-v0.4.37-win.zip"
 }
