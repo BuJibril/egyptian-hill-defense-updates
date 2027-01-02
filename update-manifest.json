@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.4.28 - Sound of life. Same save continues.",
-  "sha256": "5d1b35dc5e19e850ee77bc67b3588eca0fbb35e84e263bef4d107ed2f1767bc2",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.28/EgyptianHillDefense-v0.4.28-win.zip",
-  "version": "0.4.28",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.28/EgyptianHillDefense-v0.4.28-win.zip"
+  "notes": "Egyptian Hill Defense v0.4.29 - Player building. Same save continues.",
+  "sha256": "b3c7a30b89612b499ea614386aa1bc9bf021645e515750f553281e2ae4ab5a78",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.29/EgyptianHillDefense-v0.4.29-win.zip",
+  "version": "0.4.29",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.29/EgyptianHillDefense-v0.4.29-win.zip"
 }
