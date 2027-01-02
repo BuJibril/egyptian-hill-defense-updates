@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.4.0 - Queen Lilik's envoy caravan now trades for real: spices and wood come from Indonesia's actual stocks, Egypt pays from its treasury and sells grain back, nothing is created from nothing. The trade ship now sails a real carved channel between the Nile and the sea instead of crossing dry land. Same save continues.",
-  "sha256": "1307aefa637ce2c4c0761ca97d06d5116ec009aa2ccf4d6dd75a35a12fb74127",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.0/EgyptianHillDefense-v0.4.0-win.zip",
-  "version": "0.4.0",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.0/EgyptianHillDefense-v0.4.0-win.zip"
+  "notes": "Egyptian Hill Defense v0.4.1 - Raids are now paid for by the attacking kingdom: raiders come from its real army and carry supplies bought from its own gold and food, so Egypt's captured loot is exactly what the attacker spent. A kingdom too poor or weak to field a raid leaves Egypt in peace until it recovers. Temple loot now really reaches the raider's treasury. Same save continues.",
+  "sha256": "38ce6efe190533371515c532461cc89c7d10fd88da999cb58391c08bbdc69a5f",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.1/EgyptianHillDefense-v0.4.1-win.zip",
+  "version": "0.4.1",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.1/EgyptianHillDefense-v0.4.1-win.zip"
 }
