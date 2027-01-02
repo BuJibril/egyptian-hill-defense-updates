@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.4.30 - Siege engines. Same save continues.",
-  "sha256": "8945c5d66070e689f9329520ad6759d33326341ef84f640c1d67fa606b5da403",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.30/EgyptianHillDefense-v0.4.30-win.zip",
-  "version": "0.4.30",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.30/EgyptianHillDefense-v0.4.30-win.zip"
+  "notes": "Egyptian Hill Defense v0.4.31 - Seasons and weather. Same save continues.",
+  "sha256": "89f0b328f4f249118fce30c9607992914375af22b4a58b029c149ddcc25737a3",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.31/EgyptianHillDefense-v0.4.31-win.zip",
+  "version": "0.4.31",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.31/EgyptianHillDefense-v0.4.31-win.zip"
 }
