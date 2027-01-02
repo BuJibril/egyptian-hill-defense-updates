@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.4.26 - Formations and elite units. Same save continues.",
-  "sha256": "3485c4df0a77107d70e36bee6663b609d1521c33cc19d0baaf088d37d485c42f",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.26/EgyptianHillDefense-v0.4.26-win.zip",
-  "version": "0.4.26",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.26/EgyptianHillDefense-v0.4.26-win.zip"
+  "notes": "Egyptian Hill Defense v0.4.27 - Full textures and performance. Same save continues.",
+  "sha256": "136a1dbc14deee2591c71962133d75a2385a52debd9742fa633d0744c83e55d3",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.27/EgyptianHillDefense-v0.4.27-win.zip",
+  "version": "0.4.27",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.27/EgyptianHillDefense-v0.4.27-win.zip"
 }
