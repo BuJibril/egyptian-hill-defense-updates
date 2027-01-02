@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.3.6 - Real luxury economy: each kingdom produces its own specialty (Egypt papyrus and goldwork, Indonesia spices, China silk and porcelain and more), priced by supply and demand and traded for real gold by caravans, the trade ship and market events. Same save continues.",
-  "sha256": "baaa0b8ab860d5177a9bbbe607f50cbb9256536c73262a43a9895e929262aab9",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.3.6/EgyptianHillDefense-v0.3.6-win.zip",
-  "version": "0.3.6",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.3.6/EgyptianHillDefense-v0.3.6-win.zip"
+  "notes": "Egyptian Hill Defense v0.3.7 - Night rest for workers: porters finish their carry and sleep at home, the fishing boat stays moored at the dock all night, and caravans camp on the road until dawn with trade cargo unchanged. Same save continues.",
+  "sha256": "f5678a31fdfe69bfbc22f34bd4ce9795a9a5e6f315a2c156a9d90ac6bacd48bc",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.3.7/EgyptianHillDefense-v0.3.7-win.zip",
+  "version": "0.3.7",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.3.7/EgyptianHillDefense-v0.3.7-win.zip"
 }
