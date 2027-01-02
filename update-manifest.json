@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.4.27 - Full textures and performance. Same save continues.",
-  "sha256": "136a1dbc14deee2591c71962133d75a2385a52debd9742fa633d0744c83e55d3",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.27/EgyptianHillDefense-v0.4.27-win.zip",
-  "version": "0.4.27",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.27/EgyptianHillDefense-v0.4.27-win.zip"
+  "notes": "Egyptian Hill Defense v0.4.28 - Sound of life. Same save continues.",
+  "sha256": "5d1b35dc5e19e850ee77bc67b3588eca0fbb35e84e263bef4d107ed2f1767bc2",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.28/EgyptianHillDefense-v0.4.28-win.zip",
+  "version": "0.4.28",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.28/EgyptianHillDefense-v0.4.28-win.zip"
 }
