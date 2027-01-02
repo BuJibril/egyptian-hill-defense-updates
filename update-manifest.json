@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.4.4 - Nile banks rebuilt as grass levees that sit on the slope (no more floating or buried bank strips), northern shore water completed across the map, farm plots tilted to the hill. Same save continues.",
-  "sha256": "f3b6d26eeac70a1df27fbe879a042f7d5c2bdb2cb9724092fa9ee9cdff8a7f57",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.4/EgyptianHillDefense-v0.4.4-win.zip",
-  "version": "0.4.4",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.4/EgyptianHillDefense-v0.4.4-win.zip"
+  "notes": "Egyptian Hill Defense v0.4.5 - House yards, plazas, pens, fields and streets now hug the terrain (no more floating slab edges on the hill slope), building bases deepened, dock got posts, pyramids seated. Same save continues.",
+  "sha256": "d248e610f3a5789b24e619b43096730a7f959d701db10ce2fd8a6c0be981e11b",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.5/EgyptianHillDefense-v0.4.5-win.zip",
+  "version": "0.4.5",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.5/EgyptianHillDefense-v0.4.5-win.zip"
 }
