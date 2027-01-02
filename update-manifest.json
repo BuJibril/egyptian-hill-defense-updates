@@ -1,1 +1,9 @@
-{"exeName":"EgyptianHillDefense.exe","mandatory":false,"notes":"Egyptian Hill Defense v0.4.18 - Graphics overhaul + patrol shifts and alarm response. Same save continues.","sha256":"e612a8b57fb780c5b449f6004dff882aacb48560599c9da4c46f93cac66c52a9","url":"https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.18/EgyptianHillDefense-v0.4.18-win.zip","version":"0.4.18","zipUrl":"https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.18/EgyptianHillDefense-v0.4.18-win.zip"}
+{
+  "exeName": "EgyptianHillDefense.exe",
+  "mandatory": false,
+  "notes": "Egyptian Hill Defense v0.4.19 - Desert shelf fix: dry below-sea-level pits raised to salt flats, roads no longer dive into pits. Same save continues.",
+  "sha256": "4a68c98b4a9592b18459db9042f7eeb39f78e4d239972b8ab6deb1f3f5bf6501",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.19/EgyptianHillDefense-v0.4.19-win.zip",
+  "version": "0.4.19",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.19/EgyptianHillDefense-v0.4.19-win.zip"
+}
