@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.3.9 - Indonesia gets a real port: the trade ship docks in real water by a pier on the island shore, fishermen fish by day, carry the catch to market and go home at night. Egypt's ambient ship is now a Nile trade boat that mints no gold. Same save continues.",
-  "sha256": "9f7f9535ae657e1ba9eeaf7dc2c05809534ab612255ce557c98f4a3662e1937b",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.3.9/EgyptianHillDefense-v0.3.9-win.zip",
-  "version": "0.3.9",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.3.9/EgyptianHillDefense-v0.3.9-win.zip"
+  "notes": "Egyptian Hill Defense v0.4.0 - Queen Lilik's envoy caravan now trades for real: spices and wood come from Indonesia's actual stocks, Egypt pays from its treasury and sells grain back, nothing is created from nothing. The trade ship now sails a real carved channel between the Nile and the sea instead of crossing dry land. Same save continues.",
+  "sha256": "1307aefa637ce2c4c0761ca97d06d5116ec009aa2ccf4d6dd75a35a12fb74127",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.0/EgyptianHillDefense-v0.4.0-win.zip",
+  "version": "0.4.0",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.0/EgyptianHillDefense-v0.4.0-win.zip"
 }
