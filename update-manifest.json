@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.4.37 - Royal games. Same save continues.",
-  "sha256": "75abf40d1536a0305903b8f19043b151f5bbcb5d85b0f6af012f7c9b26b817b2",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.37/EgyptianHillDefense-v0.4.37-win.zip",
-  "version": "0.4.37",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.37/EgyptianHillDefense-v0.4.37-win.zip"
+  "notes": "Egyptian Hill Defense v0.4.38 - Wildlife and royal hunt. Same save continues.",
+  "sha256": "9610de87a7736806c13756c250bdec4fed68cccf3d2d8875819c0e7ca1dd4a13",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.38/EgyptianHillDefense-v0.4.38-win.zip",
+  "version": "0.4.38",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.38/EgyptianHillDefense-v0.4.38-win.zip"
 }
