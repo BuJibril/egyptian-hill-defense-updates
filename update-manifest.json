@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.4.6 - People, animals and props now stand on the visible ground, streets, plazas and Nile bank instead of sinking into them (dock porters were buried 0.9m in the levee). Same save continues.",
-  "sha256": "4f90ce38ddc7106c341f17df03dc2e5e25dcc9e7283ae1a99b5333dd713b8a43",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.6/EgyptianHillDefense-v0.4.6-win.zip",
-  "version": "0.4.6",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.6/EgyptianHillDefense-v0.4.6-win.zip"
+  "notes": "Egyptian Hill Defense v0.4.7 - Inland rivers with ports, fishermen and trade barges for Rome, Persia, China and the Vikings. Same save continues.",
+  "sha256": "dc5d10578fa4c9c1d9101bee81ad1279582dd0b6237c7da14710946ce9770765",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.7/EgyptianHillDefense-v0.4.7-win.zip",
+  "version": "0.4.7",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.7/EgyptianHillDefense-v0.4.7-win.zip"
 }
