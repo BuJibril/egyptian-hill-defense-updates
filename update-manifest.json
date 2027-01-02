@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.3.7 - Night rest for workers: porters finish their carry and sleep at home, the fishing boat stays moored at the dock all night, and caravans camp on the road until dawn with trade cargo unchanged. Same save continues.",
-  "sha256": "f5678a31fdfe69bfbc22f34bd4ce9795a9a5e6f315a2c156a9d90ac6bacd48bc",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.3.7/EgyptianHillDefense-v0.3.7-win.zip",
-  "version": "0.3.7",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.3.7/EgyptianHillDefense-v0.3.7-win.zip"
+  "notes": "Egyptian Hill Defense v0.3.8 - Everyone sleeps at night: Egyptian farmers and children go home, construction pauses and engineer crews rest, trade ships anchor until dawn, and the Vikings now have a port with fishermen on their north coast. Only the guards stay awake on the walls. Same save continues.",
+  "sha256": "363be82cc8e31528fcf7cf1f4c48f0ec85fcfabc1204ed684759eb8c4f6231dc",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.3.8/EgyptianHillDefense-v0.3.8-win.zip",
+  "version": "0.3.8",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.3.8/EgyptianHillDefense-v0.3.8-win.zip"
 }
