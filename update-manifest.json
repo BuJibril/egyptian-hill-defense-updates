@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.4.5 - House yards, plazas, pens, fields and streets now hug the terrain (no more floating slab edges on the hill slope), building bases deepened, dock got posts, pyramids seated. Same save continues.",
-  "sha256": "d248e610f3a5789b24e619b43096730a7f959d701db10ce2fd8a6c0be981e11b",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.5/EgyptianHillDefense-v0.4.5-win.zip",
-  "version": "0.4.5",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.5/EgyptianHillDefense-v0.4.5-win.zip"
+  "notes": "Egyptian Hill Defense v0.4.6 - People, animals and props now stand on the visible ground, streets, plazas and Nile bank instead of sinking into them (dock porters were buried 0.9m in the levee). Same save continues.",
+  "sha256": "4f90ce38ddc7106c341f17df03dc2e5e25dcc9e7283ae1a99b5333dd713b8a43",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.6/EgyptianHillDefense-v0.4.6-win.zip",
+  "version": "0.4.6",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.6/EgyptianHillDefense-v0.4.6-win.zip"
 }
