@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.4.19 - Desert shelf fix: dry below-sea-level pits raised to salt flats, roads no longer dive into pits. Same save continues.",
-  "sha256": "4a68c98b4a9592b18459db9042f7eeb39f78e4d239972b8ab6deb1f3f5bf6501",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.19/EgyptianHillDefense-v0.4.19-win.zip",
-  "version": "0.4.19",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.19/EgyptianHillDefense-v0.4.19-win.zip"
+  "notes": "Egyptian Hill Defense v0.4.20 - River valley walls: dune cliffs beside the inland rivers are now smooth valley slopes. Ports and fields unchanged. Same save continues.",
+  "sha256": "65a9b6a253a521fb2c3de8880e4d5db0b31816fa62b5f7fedc95f51334d071e0",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.20/EgyptianHillDefense-v0.4.20-win.zip",
+  "version": "0.4.20",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.20/EgyptianHillDefense-v0.4.20-win.zip"
 }
