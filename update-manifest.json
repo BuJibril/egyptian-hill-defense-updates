@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.4.2 - Rocks and palms no longer spawn in the Nile, sea or trade channel, the grassy south bank no longer bridges over the channel mouth, and bank palms sit on the bank surface instead of sunk into it. Same save continues.",
-  "sha256": "1ce928d1bc2ad88ac2a9700f2e86cf4e60cc57f2535a806984d61d24ec9347b2",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.2/EgyptianHillDefense-v0.4.2-win.zip",
-  "version": "0.4.2",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.2/EgyptianHillDefense-v0.4.2-win.zip"
+  "notes": "Egyptian Hill Defense v0.4.3 - The sea now fills the carved seabed strip north of the south-east sea and the Viking shore, the longship sails on water along its whole patrol, the trade-channel mouth is closed and water overlaps no longer flicker. Same save continues.",
+  "sha256": "85c55f4567dd984b02463471f50d44110b11c2c2fe062d2ba497dd1a4ee730f2",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.3/EgyptianHillDefense-v0.4.3-win.zip",
+  "version": "0.4.3",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.3/EgyptianHillDefense-v0.4.3-win.zip"
 }
