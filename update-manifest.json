@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.4.12 - City growth districts stay on safe dry land (never in water or inside another kingdom), street and torch per new house. Same save continues.",
-  "sha256": "e89ca65c5fe21bf20dba91cb6b0629efbd0bed4743c3051cfed047f48b4a4d5e",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.12/EgyptianHillDefense-v0.4.12-win.zip",
-  "version": "0.4.12",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.12/EgyptianHillDefense-v0.4.12-win.zip"
+  "notes": "Egyptian Hill Defense v0.4.13 - No sky animals, one natural human scale, upright farmers, seated riders, thrones sized to rulers, real selection portraits, realistic Arabic minimap, detailed fish/market stalls. Same save continues.",
+  "sha256": "5c78add526cfc6b9fccf97ddf93974c2bd95d61da8a74dd0f88a3a59486513ae",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.13/EgyptianHillDefense-v0.4.13-win.zip",
+  "version": "0.4.13",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.13/EgyptianHillDefense-v0.4.13-win.zip"
 }
