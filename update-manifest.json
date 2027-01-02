@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.4.35 - Navy and pirates. Same save continues.",
-  "sha256": "9a9d977b9f24baf4447aa58e58da1e166d49335b89dd9f4a6c8326a781e7102f",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.35/EgyptianHillDefense-v0.4.35-win.zip",
-  "version": "0.4.35",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.35/EgyptianHillDefense-v0.4.35-win.zip"
+  "notes": "Egyptian Hill Defense v0.4.36 - Sacred relics. Same save continues.",
+  "sha256": "4a89e7d5305fc71b153f44e8483312ace3003ab4b1798e1c29cabb08ef63df2a",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.36/EgyptianHillDefense-v0.4.36-win.zip",
+  "version": "0.4.36",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.36/EgyptianHillDefense-v0.4.36-win.zip"
 }
