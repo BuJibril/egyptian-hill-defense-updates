@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.4.9 - Foreign kingdoms stay solvent: armies sized to their cities, broke kingdoms demobilize excess soldiers and recover, treasury surplus spent on the realm. Same save continues.",
-  "sha256": "433e714d5a61f5df7c051f439a7848603c49351e97fa6f8a668edd8654f1dfd5",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.9/EgyptianHillDefense-v0.4.9-win.zip",
-  "version": "0.4.9",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.9/EgyptianHillDefense-v0.4.9-win.zip"
+  "notes": "Egyptian Hill Defense v0.4.10 - Corpses and blood gone after one full in-game day, King Mahmoud and Commander Hor-emheb selectable heroes, click any unit for its panel, royal court and throne, civilian animation fixes, Imhotep reports in person. Same save continues.",
+  "sha256": "db94a7e1f0cb11ad0122d7c26fbe8526f86dd88b76eb8e07b395b036a3486242",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.10/EgyptianHillDefense-v0.4.10-win.zip",
+  "version": "0.4.10",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.10/EgyptianHillDefense-v0.4.10-win.zip"
 }
