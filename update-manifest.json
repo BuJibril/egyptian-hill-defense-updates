@@ -1,9 +1,9 @@
 {
   "exeName": "EgyptianHillDefense.exe",
   "mandatory": false,
-  "notes": "Egyptian Hill Defense v0.4.32 - World wonders. Same save continues.",
-  "sha256": "9e2f8eafa4fa5035c12bf10877de071c2661edbd67c8dcc5c0c990d51e9506d6",
-  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.32/EgyptianHillDefense-v0.4.32-win.zip",
-  "version": "0.4.32",
-  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.32/EgyptianHillDefense-v0.4.32-win.zip"
+  "notes": "Egyptian Hill Defense v0.4.33 - Civilization ages. Same save continues.",
+  "sha256": "2070de35132f375bb2c6464613fa97f5a296013babc94de9f008f6230b348553",
+  "url": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.33/EgyptianHillDefense-v0.4.33-win.zip",
+  "version": "0.4.33",
+  "zipUrl": "https://github.com/BuJibril/egyptian-hill-defense-updates/releases/download/v0.4.33/EgyptianHillDefense-v0.4.33-win.zip"
 }
